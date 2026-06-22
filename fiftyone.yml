@@ -1,0 +1,7 @@
+name: "@mgustineli/subsample-view"
+description: Randomly subsample a dataset into a smaller saved view, for embeddings/visualization on very large datasets
+version: 1.0.0
+fiftyone:
+  version: ">=0.25.0"
+operators:
+  - subsample_and_save_view
